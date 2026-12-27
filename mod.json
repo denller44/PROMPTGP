@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091" },
+    "id": "denis.prompt_gp",
+    "name": "Prompt GP",
+    "version": "v1.0.0",
+    "developer": "Denis",
+    "description": "Пишешь промпт, мод строит геймплей и декор в редакторе"
+}
